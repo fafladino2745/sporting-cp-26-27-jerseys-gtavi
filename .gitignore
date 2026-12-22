@@ -1,0 +1,15 @@
+# Exclude third-party binaries and extracted game data
+tools/
+data.rpf/
+data/
+*.zip
+*.log
+*.exe
+*.dll
+*.ttpf
+*.rpf
+
+# OS / editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
