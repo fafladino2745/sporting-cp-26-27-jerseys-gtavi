@@ -1,0 +1,19 @@
+{
+  "author": "Community",
+  "build": "1.0.2.1",
+  "description": "Sporting CP 2026/2027 Home, UCL Alternate & 120th Anniversary Strike jerseys for Jason (JASON 7) and Lucia (LUCIA 7).",
+  "files": [
+    "data.rpf/data/decoration_presets.zmt.xml",
+    "data/ttdb/peds/decorations_0_3.ttpf/e4ce6c819ae2bcc0.png",
+    "data/ttdb/peds/decorations_1_3.ttpf/2a79c6134c765959.png",
+    "data/ttdb/peds/decorations_1_3.ttpf/ba42bb42490d3601.png",
+    "data/ttdb/peds/decorations_1_3.ttpf/e1f604c0a1008041.png",
+    "data/ttdb/peds/decorations_2_3.ttpf/a294a4dde6bb21c6.png",
+    "data/ttdb/peds/decorations_3_3.ttpf/669e862933df4a1b.png",
+    "data/ttdb/peds/decorations_3_3.ttpf/96627979d3d862e7.png",
+    "data/ttdb/peds/decorations_3_3.ttpf/aafcfa0eb88201a7.png",
+    "data/ttdb/peds/decorations_3_3.ttpf/ac6e49bffd449d2b.png"
+  ],
+  "name": "Sporting CP 26-27 Jerseys",
+  "version": "1.0"
+}
